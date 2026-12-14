@@ -4,9 +4,9 @@
 
 نظام عربي لإدارة شركات تأجير السيارات من Digital Nuqta لعُمان ومصر والسعودية: الأسطول والعملاء وعقود التأجير والمدفوعات والصيانة والمخالفات والفواتير والمحاسبة والفروع والتقارير.
 
-🌐 **صفحة البرنامج والشاشات والأسعار:** https://mohammed-abdelwahed.github.io/nuqta-autorent/
+🌐 **صفحة البرنامج والفيديو والأسعار:** https://mohammed-abdelwahed.github.io/nuqta-autorent/
 
-![لوحة تحكم نقطة أوتو رينت](assets/screens/dashboard.png)
+[![شاهد جولة حقيقية داخل نقطة أوتو رينت](assets/poster.jpg)](https://mohammed-abdelwahed.github.io/nuqta-autorent/#video)
 
 ## الوحدات الأساسية
 

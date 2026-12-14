@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نقطة أوتو رينت — Digital Nuqta</title>
+<meta name="description" content="نظام عربي لإدارة شركات تأجير السيارات: الأسطول والعملاء وعقود التأجير والمدفوعات والصيانة والمخالفات والفواتير والمحاسبة والفروع والتقارير في نظام واحد.">
+<link rel="canonical" href="https://mohammed-abdelwahed.github.io/nuqta-autorent/">
+<meta property="og:type" content="website"><meta property="og:title" content="نقطة أوتو رينت">
+<meta property="og:description" content="أسطولك وعقودك وحساباتك — شركة التأجير كاملة في نظام واحد"><meta property="og:url" content="https://mohammed-abdelwahed.github.io/nuqta-autorent/">
+<meta property="og:image" content="https://mohammed-abdelwahed.github.io/nuqta-autorent/assets/og.svg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/logo.svg"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "نقطة أوتو رينت", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "نظام عربي لإدارة شركات تأجير السيارات: الأسطول والعملاء وعقود التأجير والمدفوعات والصيانة والمخالفات والفواتير والمحاسبة والفروع والتقارير في نظام واحد.", "url": "https://mohammed-abdelwahed.github.io/nuqta-autorent/", "publisher": {"@type": "Organization", "name": "Digital Nuqta"}}</script>
+<style>
+:root{--green:#4EAD4C;--orange:#E96725;--ink:#17301f;--muted:#5b6b60;--bg:#f7f5ee;--card:#fff;--line:#e3e0d2;--dark:#12351f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(247,245,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}.nav img{height:42px;width:auto}
+.nav nav{display:flex;gap:18px;font-size:15px}.nav a{text-decoration:none}.cta{background:var(--orange);color:#fff!important;padding:9px 18px;border-radius:999px;font-weight:700}
+.hero{padding:64px 0 44px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.eyebrow{color:var(--orange);font-weight:800;letter-spacing:.02em}h1{font-size:clamp(34px,5.4vw,58px);line-height:1.2;margin:8px 0}
+.tagline{font-size:clamp(19px,2.6vw,25px);color:var(--dark);font-weight:700}.lead{color:var(--muted);font-size:18px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-block;text-decoration:none;padding:12px 24px;border-radius:12px;font-weight:800}
+.btn.primary{background:var(--green);color:#fff}.btn.ghost{border:1.5px solid var(--dark)}
+.audience{margin-top:18px;font-size:15px;color:var(--muted)}
+.mock{background:var(--dark);border-radius:22px;padding:22px;color:#eef6ee;box-shadow:0 24px 50px rgba(18,53,31,.22)}
+.mock .bar{display:flex;gap:7px;margin-bottom:18px}.mock .bar i{width:11px;height:11px;border-radius:50%;background:#ffffff55;display:block}
+.mock h3{margin:0 0 4px;font-size:19px}.mock small{color:#bcd6bf}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.kpi{background:#ffffff14;border:1px solid #ffffff22;border-radius:14px;padding:12px;font-size:13px}.kpi b{display:block;font-size:16px;color:#fff}
+.rows div{display:flex;justify-content:space-between;gap:12px;padding:10px 2px;border-top:1px solid #ffffff1f;font-size:14px}
+.pill{background:var(--orange);border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700}
+section{padding:42px 0}h2{font-size:clamp(26px,3.6vw,38px);margin:0 0 8px}.sub{color:var(--muted);max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--muted)}
+.card .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#e9f5e6;color:var(--dark);font-weight:900;margin-bottom:10px}
+.pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:22px}
+.pain{background:#fff7f1;border:1px solid #f3ddcb;border-radius:14px;padding:16px;font-weight:600}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}
+.step{background:var(--dark);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700}.arrow{color:var(--orange);font-weight:900}
+.price{background:linear-gradient(135deg,var(--dark),#1d5a30);color:#fff;border-radius:24px;padding:34px}
+.price p{color:#dcecdc}.price .big{font-size:clamp(22px,3.4vw,34px);font-weight:900;line-height:1.5}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-top:12px}
+summary{font-weight:800;cursor:pointer}details p{color:var(--muted);margin:8px 0 0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer img{height:38px}.note{font-size:13px}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:40px}.nav nav a:not(.cta){display:none}}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+
+/* Cairo premium upgrade */
+body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;font-size:19px}
+.wrap{max-width:1240px;padding:0 24px}
+.nav{padding:14px 0}.nav img{height:56px}.nav nav{font-size:17px;font-weight:700}
+.hero{padding:88px 0 56px;gap:52px}
+.eyebrow{font-size:18px}
+h1{font-size:clamp(48px,6.4vw,78px);font-weight:900;line-height:1.15}
+.tagline{font-size:clamp(24px,3.2vw,34px);font-weight:800;line-height:1.5}
+.lead{font-size:21px}
+.btn{padding:16px 34px;border-radius:16px;font-size:20px}
+.audience{font-size:17px}
+.mock{border-radius:28px;padding:30px}.mock h3{font-size:24px}.kpi{font-size:15px;padding:16px}.kpi b{font-size:19px}.rows div{font-size:16px;padding:13px 2px}
+section{padding:64px 0}h2{font-size:clamp(34px,4.4vw,50px);font-weight:900}.sub{font-size:20px;max-width:860px}
+.grid{gap:20px;margin-top:32px}.card{border-radius:22px;padding:28px;box-shadow:0 10px 30px rgba(23,48,31,.06)}.card h3{font-size:23px;font-weight:800}.card p{font-size:18px}
+.card .num{width:44px;height:44px;border-radius:14px;font-size:20px}
+.pains{gap:16px;margin-top:30px}.pain{border-radius:18px;padding:22px;font-size:19px}
+.flow{gap:14px;margin-top:30px}.step{padding:12px 26px;font-size:19px}
+.price{border-radius:30px;padding:48px}.price .big{font-size:clamp(28px,4vw,44px);font-weight:900}
+details{border-radius:18px;padding:20px 26px;font-size:19px}summary{font-weight:800}
+.video-shell{background:linear-gradient(145deg,#0d2a18,#1d5a30 65%,#2c7a3f);border-radius:30px;padding:38px;color:#fff;box-shadow:0 28px 60px rgba(18,53,31,.25)}
+.video-shell h2{color:#fff}.video-shell .sub{color:#dcecdc}
+.video-shell video{display:block;width:100%;aspect-ratio:16/9;border-radius:20px;background:#000;margin-top:28px;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+.video-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.video-meta span{background:#ffffff1c;border:1px solid #ffffff33;border-radius:999px;padding:6px 18px;font-weight:700;font-size:16px}
+@media(max-width:820px){.hero{padding-top:52px}.video-shell{padding:24px}.price{padding:30px}}
+
+/* Professional pricing */
+.pricing-head{text-align:center;max-width:820px;margin:0 auto}
+.pricing-head .sub{margin-inline:auto}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px;align-items:stretch}
+.price-card{background:#fff;border:2px solid var(--line);border-radius:26px;padding:32px 26px;text-align:center;box-shadow:0 14px 36px rgba(23,48,31,.07);display:flex;flex-direction:column}
+.price-card.featured{border-color:var(--green);background:linear-gradient(180deg,#f2f9ef,#fff);transform:translateY(-8px);box-shadow:0 24px 48px rgba(29,90,48,.16)}
+.price-card .country{font-size:21px;font-weight:900;color:var(--dark)}
+.price-card .amount{font-size:clamp(44px,5vw,62px);font-weight:900;line-height:1.15;color:var(--ink);margin-top:10px}
+.price-card .currency{font-size:20px;font-weight:800;color:var(--muted)}
+.price-card .once{display:inline-block;margin:14px auto 0;background:#e9f5e6;color:var(--dark);border-radius:999px;padding:5px 18px;font-weight:800;font-size:16px}
+.price-card .founding{margin-top:22px;background:#fff3ea;border:1.5px dashed #f0b48c;border-radius:18px;padding:16px}
+.price-card .founding small{display:block;color:var(--orange);font-weight:900;font-size:15px}
+.price-card .founding b{font-size:27px;font-weight:900;color:var(--ink)}
+.price-includes{margin-top:24px;background:var(--dark);color:#fff;border-radius:26px;padding:30px 34px}
+.price-includes h3{margin:0 0 14px;font-size:25px;font-weight:900}
+.includes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.includes-grid span{background:#ffffff14;border:1px solid #ffffff26;border-radius:14px;padding:12px 16px;font-weight:700;font-size:17px}
+.price-note{color:#cfe3d1;font-size:16px;margin:18px 0 0}
+.pricing-cta{text-align:center;margin-top:30px}
+@media(max-width:900px){.pricing-grid{grid-template-columns:1fr}.price-card.featured{transform:none}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:26px}.shot{margin:0;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 16px 36px rgba(0,0,0,.22)}.shot img{width:100%;display:block}.shot figcaption{padding:10px 16px;font-weight:800;color:var(--ink);text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a href="https://mohammed-abdelwahed.github.io/nuqta-autorent/" aria-label="Digital Nuqta"><img src="assets/logo.svg" alt="Digital Nuqta"></a>
+<nav><a href="#screens">الشاشات</a><a href="#modules">الوحدات</a><a href="#workflow">دورة العمل</a><a href="#pricing">البدء</a><a href="#faq">الأسئلة</a><a class="cta" href="https://wa.me/96871787129?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B9%D8%B1%D8%B6%20%D8%B9%D9%85%D9%84%D9%8A%20%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20Nuqta%20AutoRent%20%7C%20%D9%86%D9%82%D8%B7%D8%A9%20%D8%A3%D9%88%D8%AA%D9%88%20%D8%B1%D9%8A%D9%86%D8%AA%20%D9%85%D9%86%20Digital%20Nuqta.">اطلب عرضًا عمليًا</a></nav></div></header>
+<main class="wrap">
+<div class="hero"><div>
+<div class="eyebrow">Digital Nuqta · Nuqta AutoRent</div>
+<h1>نقطة أوتو رينت | Nuqta AutoRent</h1><p class="tagline">أسطولك وعقودك وحساباتك — شركة التأجير كاملة في نظام واحد</p><p class="lead">نظام عربي لإدارة شركات تأجير السيارات: الأسطول والعملاء وعقود التأجير والمدفوعات والصيانة والمخالفات والفواتير والمحاسبة والفروع والتقارير في نظام واحد.</p>
+<div class="actions"><a class="btn primary" href="https://wa.me/96871787129?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B9%D8%B1%D8%B6%20%D8%B9%D9%85%D9%84%D9%8A%20%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20Nuqta%20AutoRent%20%7C%20%D9%86%D9%82%D8%B7%D8%A9%20%D8%A3%D9%88%D8%AA%D9%88%20%D8%B1%D9%8A%D9%86%D8%AA%20%D9%85%D9%86%20Digital%20Nuqta.">اطلب عرضًا عمليًا</a><a class="btn ghost" href="#screens">شاهد الشاشات</a></div>
+<p class="audience">مصمم لشركات ومكاتب تأجير السيارات في عُمان ومصر والسعودية، من فرع واحد إلى فروع متعددة.</p></div>
+<div class="mock" aria-label="تصور توضيحي للوحة التحكم"><div class="bar"><i></i><i></i><i></i></div>
+<h3>لوحة تحكم نقطة أوتو رينت</h3><small>تصور توضيحي للواجهة — العرض العملي يكون من النظام نفسه</small>
+<div class="kpis"><div class="kpi"><b>أسطول</b>حالة كل سيارة</div><div class="kpi"><b>عقود</b>تسليم واستلام</div><div class="kpi"><b>مالية</b>فواتير ومحاسبة</div></div>
+<div class="rows"><div><span>السيارات والأسطول</span><span class="pill">مفعّل</span></div>
+<div><span>العملاء والمستندات</span><span class="pill">مفعّل</span></div>
+<div><span>عقود التأجير والمدفوعات</span><span class="pill">مفعّل</span></div>
+<div><span>الصيانة والمخالفات</span><span class="pill">مفعّل</span></div></div></div></div>
+
+<section id="screens"><div class="video-shell"><div class="eyebrow">شاشات حقيقية من داخل البرنامج</div>
+<h2>جولة بصرية داخل نقطة أوتو رينت</h2>
+<p class="sub">لقطات فعلية من النظام ببيانات تجريبية: لوحة التحكم والأسطول والعقود والعملاء والصيانة والتقارير. الفيديو الشامل قيد الإنتاج وسيُضاف هنا.</p>
+<div class="shots"><figure class="shot"><img src="assets/screens/dashboard.png" alt="شاشة لوحة التحكم في نقطة أوتو رينت" loading="lazy"><figcaption>لوحة التحكم</figcaption></figure><figure class="shot"><img src="assets/screens/cars.png" alt="شاشة السيارات والأسطول في نقطة أوتو رينت" loading="lazy"><figcaption>السيارات والأسطول</figcaption></figure><figure class="shot"><img src="assets/screens/contracts.png" alt="شاشة عقود التأجير في نقطة أوتو رينت" loading="lazy"><figcaption>عقود التأجير</figcaption></figure><figure class="shot"><img src="assets/screens/customers.png" alt="شاشة العملاء في نقطة أوتو رينت" loading="lazy"><figcaption>العملاء</figcaption></figure><figure class="shot"><img src="assets/screens/maintenance.png" alt="شاشة الصيانة في نقطة أوتو رينت" loading="lazy"><figcaption>الصيانة</figcaption></figure><figure class="shot"><img src="assets/screens/reports.png" alt="شاشة التقارير في نقطة أوتو رينت" loading="lazy"><figcaption>التقارير</figcaption></figure></div>
+<div class="video-meta"><span>تصوير من النظام نفسه</span><span>بيانات تجريبية</span><span>واجهة عربية كاملة</span></div>
+</div></section>
+
+<section><h2>المشكلة التي يحلها</h2><p class="sub">عندما تتوزع العقود وحالة السيارات والمدفوعات بين الدفاتر والرسائل، تضيع السيارات وتتأخر التحصيلات.</p><div class="pains"><div class="pain">لا تعرف حالة كل سيارة: متاحة أم مؤجرة أم في الصيانة</div>
+<div class="pain">عقود ومدفوعات وتأمينات متفرقة يصعب تتبعها</div>
+<div class="pain">صيانة ومخالفات تُكتشف متأخرًا وتكلف أكثر</div>
+<div class="pain">حسابات الفروع لا تتجمع في تقرير واحد</div></div></section>
+<section id="modules"><h2>الوحدات الأساسية</h2><p class="sub">كل وحدة تعمل على البيانات نفسها، فلا تُدخل المعلومة مرتين ولا تتعارض التقارير.</p><div class="grid"><article class="card"><span class="num">1</span><h3>السيارات والأسطول</h3><p>ملف كامل لكل سيارة: بياناتها وحالتها وأسعارها اليومية والأسبوعية والشهرية ومستنداتها.</p></article><article class="card"><span class="num">2</span><h3>العملاء والمستندات</h3><p>ملفات عملاء أفراد وشركات مع مستنداتهم محفوظة ومنظمة.</p></article><article class="card"><span class="num">3</span><h3>عقود التأجير</h3><p>عقود تسليم واستلام بأحداثها ومدفوعاتها، مع نسخة PDF جاهزة للطباعة والتوقيع.</p></article><article class="card"><span class="num">4</span><h3>العمليات اليومية</h3><p>متابعة حركة السيارات والعقود الجارية والمنتهية من شاشة واحدة.</p></article><article class="card"><span class="num">5</span><h3>الصيانة والمخالفات</h3><p>تسجيل الصيانة والمخالفات وربطها بالسيارة والعقد حتى لا تضيع التكلفة.</p></article><article class="card"><span class="num">6</span><h3>الفواتير والمدفوعات</h3><p>فواتير ومدفوعات ومستحقات واضحة لكل عميل وعقد.</p></article><article class="card"><span class="num">7</span><h3>المحاسبة</h3><p>مصروفات وقيود يومية وشجرة حسابات مدمجة مع عمليات التأجير.</p></article><article class="card"><span class="num">8</span><h3>الفروع والتقارير والتدقيق</h3><p>إدارة فروع متعددة بصلاحيات دقيقة، وتقارير أسطول ومالية، وسجل تدقيق للعمليات.</p></article></div></section>
+<section id="workflow"><h2>دورة العمل</h2><p class="sub">من حجز السيارة إلى إغلاق العقد والتقرير في مسار واحد واضح.</p><div class="flow"><span class="step">تسجيل العميل</span><span class="arrow" aria-hidden="true">←</span><span class="step">اختيار السيارة</span><span class="arrow" aria-hidden="true">←</span><span class="step">عقد التأجير</span><span class="arrow" aria-hidden="true">←</span><span class="step">التسليم والمتابعة</span><span class="arrow" aria-hidden="true">←</span><span class="step">الاستلام والفاتورة</span></div></section>
+<section id="pricing">
+<div class="pricing-head"><div class="eyebrow">الأسعار</div>
+<h2>سعر واحد واضح، بلا اشتراك شهري</h2>
+<p class="sub">ادفع مرة واحدة واحصل على ترخيص دائم. اختر دولتك، واعرف سعرك النهائي من أول نظرة.</p></div>
+<div class="pricing-grid">
+<article class="price-card"><div class="country">مصر</div>
+<div class="amount">7,900</div><div class="currency">جنيه</div><div class="once">دفعة واحدة · ترخيص دائم</div>
+<div class="founding"><small>عرض أول 5 عملاء مؤسسين</small><b>5,900 جنيه</b></div></article>
+<article class="price-card featured"><div class="country">عُمان</div>
+<div class="amount">149</div><div class="currency">ريال عُماني</div><div class="once">دفعة واحدة · ترخيص دائم</div>
+<div class="founding"><small>عرض أول 5 عملاء مؤسسين</small><b>99 ريالًا عُمانيًا</b></div></article>
+<article class="price-card"><div class="country">السعودية</div>
+<div class="amount">1,490</div><div class="currency">ريال سعودي</div><div class="once">دفعة واحدة · ترخيص دائم</div>
+<div class="founding"><small>عرض أول 5 عملاء مؤسسين</small><b>990 ريالًا سعوديًا</b></div></article>
+</div>
+<div class="price-includes"><h3>السعر يشمل</h3>
+<div class="includes-grid">
+<span>الترخيص الدائم للنظام</span><span>الإعداد الأساسي</span><span>تدريب فريقك</span><span>دعم وتحديثات السنة الأولى</span>
+</div>
+<p class="price-note">بعد السنة الأولى، الدعم والتحديثات اختيارية بنسبة 20% من سعر الشراء سنويًا. الضرائب والخدمات الخارجية والأجهزة والتطوير الخاص غير مشمولة.</p></div>
+<div class="pricing-cta"><a class="btn primary" href="https://wa.me/96871787129?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B9%D8%B1%D8%B6%20%D8%B9%D9%85%D9%84%D9%8A%20%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20Nuqta%20AutoRent%20%7C%20%D9%86%D9%82%D8%B7%D8%A9%20%D8%A3%D9%88%D8%AA%D9%88%20%D8%B1%D9%8A%D9%86%D8%AA%20%D9%85%D9%86%20Digital%20Nuqta.">احجز عرضك العملي على واتساب</a></div>
+</section>
+<section id="faq"><h2>أسئلة شائعة</h2><details><summary>هل يدير أكثر من فرع؟</summary><p>نعم، فروع متعددة بصلاحيات دقيقة لكل فرع وفريق، وتقارير مجمعة.</p></details>
+<details><summary>هل يطبع عقد التأجير؟</summary><p>نعم، عقد PDF جاهز للطباعة والتوقيع من بيانات العقد نفسه.</p></details>
+<details><summary>هل فيه محاسبة مدمجة؟</summary><p>نعم، فواتير ومصروفات وقيود يومية وشجرة حسابات مرتبطة بعمليات التأجير.</p></details>
+<details><summary>كيف تبدأ؟</summary><p>بعرض عملي يغطي الأسطول والعميل والعقد والتسليم والاستلام والمالية والتقارير قبل أي التزام.</p></details></section>
+</main>
+<footer><div class="wrap"><img src="assets/logo.svg" alt="Digital Nuqta">
+<p>نقطة أوتو رينت — منتج من <b>Digital Nuqta | نقطة للحلول الرقمية</b> لخدمة منشآت عُمان ومصر والسعودية.</p>
+<p class="note">هذه صفحة تعريفية بالمنتج فقط، ولا تتضمن الكود المصدري للنظام. جميع الحقوق محفوظة لشركة نقطة للحلول الرقمية.</p></div></footer>
+</body></html>
